@@ -1,0 +1,41 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "BrainTumorApp/1.0.0": {
+        "dependencies": {
+          "Nifti.NET": "1.2.0"
+        },
+        "runtime": {
+          "BrainTumorApp.dll": {}
+        }
+      },
+      "Nifti.NET/1.2.0": {
+        "runtime": {
+          "lib/netstandard2.1/Nifti.NET.dll": {
+            "assemblyVersion": "1.2.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "BrainTumorApp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Nifti.NET/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-E8UYUpZHELOwQBdcp6WEMg/WEWzRoJMaZVl0KbepT5Nh2Ep1yijJzTb7qkgh+BplJGI2lE8lVbwu964x672/2A==",
+      "path": "nifti.net/1.2.0",
+      "hashPath": "nifti.net.1.2.0.nupkg.sha512"
+    }
+  }
+}

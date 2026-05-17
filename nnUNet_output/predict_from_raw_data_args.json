@@ -1,0 +1,11 @@
+{
+    "folder_with_segs_from_prev_stage": null,
+    "list_of_lists_or_source_folder": "D:\\test\\nnUNet_test",
+    "num_parts": 1,
+    "num_processes_preprocessing": 8,
+    "num_processes_segmentation_export": 8,
+    "output_folder_or_list_of_truncated_output_files": "D:\\test\\nnUNet_output",
+    "overwrite": true,
+    "part_id": 0,
+    "save_probabilities": false
+}
